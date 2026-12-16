@@ -2,6 +2,8 @@
 
 本仓库是对 **PsychonautWiki Journal** Android 应用的**非官方简体中文汉化版**，基于原版 **v11.11** 制作。
 
+> 声明：纯 AI 写。
+
 ## 简介
 
 - 原仓库地址：<https://github.com/isaakhanimann/psychonautwiki-journal-android>
